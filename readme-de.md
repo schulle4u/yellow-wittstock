@@ -1,6 +1,6 @@
 # Wittstock 1.0.3
 
-Wittstock ist ein klassenloses Theme. Entworfen von Steffen Schultz.
+Wittstock ist ein klassenloses Theme. Erweiterung für Yellow. Entworfen von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto"></p>
 

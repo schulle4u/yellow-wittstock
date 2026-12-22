@@ -1,4 +1,4 @@
-# Wittstock 1.0.3
+# Wittstock 1.0.4
 
 Wittstock is a classless theme. Extension for Yellow. Designed by Steffen Schultz.
 
